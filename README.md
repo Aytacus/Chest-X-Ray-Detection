@@ -1,11 +1,6 @@
 # Chest X-Ray Classification — COVID-19 / Normal / Pneumonia
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-2.19.0-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kaggle-GPU%20T4-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Best%20Accuracy-98.34%25-2ecc71?style=for-the-badge"/>
-</p>
+
 
 ---
 
